@@ -1,0 +1,25 @@
+
+        <item>BS Islamic Studies, Islamic History</item>
+    </string-array>
+
+    <!-- Department Descriptions -->
+    <string-array name="department_descriptions">
+        <item>Study of computer systems, programming and software development.</item>
+        <item>Study of English language, literature and communication skills.</item>
+        <item>Study of mathematical concepts and problem solving.</item>
+        <item>Study of matter, energy and physical sciences.</item>
+        <item>Study of economics, markets and financial systems.</item>
+        <item>Study of Islamic knowledge, history and teachings.</item>
+    </string-array>
+
+    <!-- Department Website URLs (Sample URLs) -->
+    <string-array name="department_websites">
+        <item>https://www.google.com/search?q=computer+science</item>
+        <item>https://www.google.com/search?q=english+department</item>
+        <item>https://www.google.com/search?q=mathematics</item>
+        <item>https://www.google.com/search?q=physics</item>
+        <item>https://www.google.com/search?q=economics</item>
+        <item>https://www.google.com/search?q=islamic+studies</item>
+    </string-array>
+
+</resources>
