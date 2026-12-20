@@ -1,0 +1,134 @@
+
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Application Information -->
+    <string name="app_name">CampusConnect</string>
+    <string name="college_name">National University of Pakistan</string>
+    <string name="welcome_title">Welcome to CampusConnect</string>
+
+    <string name="welcome_message">
+        Your pocket guide to college. Find departments,
+        contact offices and explore campus information.
+    </string>
+
+    <string name="about_college">
+        National University of Pakistan provides educational
+        facilities and academic opportunities for students.
+        Explore our departments and campus services.
+    </string>
+
+    <!-- Navigation Tabs -->
+    <string name="home">Home</string>
+    <string name="departments">Departments</string>
+    <string name="contact">Contact</string>
+
+    <!-- Home Buttons -->
+    <string name="call_admission">Call Admission Office</string>
+    <string name="visit_website">Visit College Website</string>
+    <string name="notice_board">Notice Board</string>
+
+    <!-- Department Screen -->
+    <string name="department_heading">Our Departments</string>
+    <string name="department_details">Department Details</string>
+    <string name="hod_label">Head of Department:</string>
+    <string name="room_label">Room / Block:</string>
+    <string name="phone_label">Phone:</string>
+    <string name="programmes_label">Programmes Offered:</string>
+    <string name="description_label">About Department:</string>
+    <string name="call_department">Call Department</string>
+    <string name="department_website">Department Web Page</string>
+
+    <!-- Contact Information -->
+    <string name="contact_heading">Contact Information</string>
+    <string name="office_address">Kashmir Road, Rawalpindi, Pakistan</string>
+    <string name="office_phone">03000000000</string>
+    <string name="office_email">info@example.com</string>
+    <string name="office_timings">Monday - Friday, 8:00 AM - 2:00 PM</string>
+    <string name="call_office">Call Office</string>
+
+    <!-- Menu Items -->
+    <string name="menu_about">About</string>
+    <string name="menu_share">Share App</string>
+    <string name="menu_exit">Exit</string>
+
+    <!-- Dialog Messages -->
+    <string name="about_title">About CampusConnect</string>
+    <string name="about_message">
+        CampusConnect Version 1.0
+        Developer: Student Project
+    </string>
+
+    <string name="exit_title">Exit Application</string>
+    <string name="exit_message">Are you sure you want to exit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Notification -->
+    <string name="notification_title">CampusConnect Notice</string>
+    <string name="notification_message">
+        Admissions for Spring 2027 are open.
+    </string>
+    <string name="notification_channel">Campus Notifications</string>
+
+    <!-- Department Names -->
+    <string-array name="department_names">
+        <item>Computer Science</item>
+        <item>English</item>
+        <item>Mathematics</item>
+        <item>Physics</item>
+        <item>Economics</item>
+        <item>Islamic Studies</item>
+    </string-array>
+
+    <!-- HOD Names (Sample Data) -->
+    <string-array name="department_hods">
+        <item>Dr. Ahmed Khan</item>
+        <item>Dr. Sara Ali</item>
+        <item>Dr. Muhammad Usman</item>
+        <item>Dr. Ayesha Malik</item>
+        <item>Dr. Hassan Raza</item>
+        <item>Dr. Fatima Noor</item>
+    </string-array>
+
+    <!-- Department Phone Numbers (Demo Numbers) -->
+    <string-array name="department_phones">
+        <item>03000000001</item>
+        <item>03000000002</item>
+        <item>03000000003</item>
+        <item>03000000004</item>
+        <item>03000000005</item>
+        <item>03000000006</item>
+    </string-array>
+
+    <!-- Department Rooms -->
+    <string-array name="department_rooms">
+        <item>Block A - Room 101</item>
+        <item>Block A - Room 102</item>
+        <item>Block B - Room 201</item>
+        <item>Block B - Room 202</item>
+        <item>Block C - Room 301</item>
+        <item>Block C - Room 302</item>
+    </string-array>
+
+    <!-- Programmes -->
+    <string-array name="department_programmes">
+        <item>BS Computer Science, BS Software Engineering</item>
+        <item>BS English, English Literature</item>
+        <item>BS Mathematics, Applied Mathematics</item>
+        <item>BS Physics, Applied Physics</item>
+        <item>BS Economics, Applied Economics</item>
+        <item>BS Islamic Studies, Islamic Education</item>
+    </string-array>
+
+    <!-- Department Descriptions -->
+    <string-array name="department_descriptions">
+        <item>Study of computing, programming and software development.</item>
+        <item>Study of English language, literature and communication.</item>
+        <item>Study of mathematical concepts and problem solving.</item>
+        <item>Study of matter, energy and physical phenomena.</item>
+        <item>Study of economics, markets and financial systems.</item>
+        <item>Study of Islamic knowledge, history and teachings.</item>
+    </string-array>
+
+</resources>
